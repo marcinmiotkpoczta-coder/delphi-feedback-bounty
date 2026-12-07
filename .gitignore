@@ -1,0 +1,42 @@
+# Sekrety — NIGDY nie commitowac
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Wirtualne srodowisko
+.venv/
+venv/
+env/
+
+# Cache Pythona
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Zrodla Pythona — celowo NIE publikowane (repo zawiera tylko raport)
+*.py
+
+# Logi
+*.log
+logs/
+
+# Backupy
+*.bak
+*.bak.*
+*.orig
+*.rej
+*~
+
+# Artefakty dowodowe (duze PNG, moga zawierac dane rynku)
+artifacts/
+evidence-log.jsonl
+
+# Systemowe
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
